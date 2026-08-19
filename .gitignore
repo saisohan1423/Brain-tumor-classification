@@ -1,0 +1,20 @@
+# 1. Ignore Python junk and cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+venv/
+env/
+
+# 2. Ignore the heavy MRI dataset folder
+data/
+data/*
+
+# 3. Ignore test images uploaded in the web app
+static/uploads/*
+!static/uploads/.gitkeep
+
+# Ignore heavy model weights
+model/*.pkl
+*.pkl

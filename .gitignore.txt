@@ -1,0 +1,20 @@
+# Python cache & virtual envs
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+venv/
+env/
+
+# Large Model weights (exceeds 100MB limit)
+model/*.pkl
+*.pkl
+
+# MRI Dataset folder inside model
+model/data/
+model/data/*
+data/
+
+# Uploaded test images
+static/uploads/*
